@@ -1,0 +1,16 @@
+{
+	"1": {
+		"username": "admin",
+		"correo": "admin@mail.com",
+		"rol": "student",
+		"institucion": "institucion_1",
+		"password": "123"
+	},
+	"2": {
+		"username": "rafa24",
+		"correo": "rafa@modelo.com",
+		"rol": "student",
+		"institucion": "Universidad Modelo",
+		"password": "123"
+	}
+}

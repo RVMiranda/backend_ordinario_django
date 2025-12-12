@@ -1,0 +1,7 @@
+Django==5.0
+djangorestframework
+firebase-admin
+python-dotenv
+redis
+Pillow
+django-cors-headers

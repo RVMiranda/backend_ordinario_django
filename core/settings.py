@@ -52,6 +52,7 @@ INSTALLED_APPS = [
     'anuncios',
     'tareas',
     'calificaciones',
+    'web',
 ]
 
 MIDDLEWARE = [

@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="text-center py-5">
+    <h1 class="display-4">Panel de Administración</h1>
+    <p class="lead">Gestiona tu escuela desde aquí</p>
+    <hr class="my-4">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h3>👨‍🎓 Estudiantes</h3>
+                <a href="{% url 'estudiante_list' %}" class="btn btn-outline-primary">Gestionar</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h3>📝 Tareas</h3>
+                <a href="{% url 'tarea_list' %}" class="btn btn-outline-primary">Gestionar</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h3>💯 Calificaciones</h3>
+                <a href="{% url 'calificacion_list' %}" class="btn btn-outline-primary">Gestionar</a>
+            </div>
+        </div>
+        <div class="col-md-4 mt-3">
+    <div class="card p-3 shadow-sm">
+        <h3>📚 Materias</h3>
+        <p class="display-6">{{ total_materias }}</p>
+        <a href="{% url 'materia_list' %}" class="btn btn-outline-primary">Gestionar</a>
+    </div>
+</div>
+    <div class="col-md-4 mt-3">
+        <div class="card p-3 shadow-sm">
+            <h3>📢 Anuncios</h3>
+            <p class="display-6">{{ total_anuncios }}</p>
+            <a href="{% url 'anuncio_list' %}" class="btn btn-outline-primary">Gestionar</a>
+        </div>
+    </div>
+    <div class="col-md-4 mt-3">
+        <div class="card p-3 shadow-sm">
+            <h3>🏢 Instituciones</h3>
+            <p class="display-6">{{ total_instituciones }}</p>
+            <a href="{% url 'institucion_list' %}" class="btn btn-outline-primary">Gestionar</a>
+        </div>
+    </div>
+    <div class="col-md-4 mt-3">
+    <div class="card p-3 shadow-sm border-primary">
+        <h3>🔐 Usuarios</h3>
+        <p class="text-muted">Accesos a la App</p>
+        <a href="{% url 'user_list' %}" class="btn btn-primary">Gestionar Usuarios</a>
+    </div>
+</div>
+</div>
+{% endblock %}

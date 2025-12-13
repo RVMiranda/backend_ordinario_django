@@ -16,7 +16,21 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from django.urls import include
 
 urlpatterns = [
+    # Panel de Administración de Django (el que ya usabas)
     path('admin/', admin.site.urls),
+    
+    # --- APLICACIÓN WEB (Para el Profesor) ---
+    # Esto servirá el Dashboard en http://localhost:8000/
+    path('', include('web.urls')), 
+    
+    # --- API ENDPOINTS (Para la App de iPhone) ---
+    path("auth/", include("auth_app.urls")),
+    path("materias/", include("materias.urls")),
+    path("tareas/", include("tareas.urls")),
+    path("calificaciones/", include("calificaciones.urls")),
+    path("anuncios/", include("anuncios.urls")),
+    # path("estudiantes/", include("estudiantes.urls")), # Descomenta si tienes API de estudiantes
 ]
